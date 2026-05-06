@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tienda Adidas con productos nuevos de la temporada 2026."
+    />
+
+    <link rel="stylesheet" href="style/style.css" />
+
+    <title>Adidas</title>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <section class="header__content">
+        <article class="header__menu openInfo">
+          <img src="img/header/menu-align-justify.svg" alt="Menú" />
+        </article>
+
+        <article class="header__logo">
+          <img src="img/header/adidas_head.svg" alt="Logo Adidas" />
+        </article>
+
+        <article class="header__cart" id="icon">
+          <img src="img/header/boxShoes_icon_logo.png" alt="Carrito" />
+          <article class="header__count">
+            <span id="count">0</span>
+          </article>
+        </article>
+      </section>
+    </header>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+      <button class="nave__close">✕</button>
+      <ul class="nave__menu">
+        <li class="nave__item"><a href="#">Inicio</a></li>
+        <li class="nave__item"><a href="#products">Productos</a></li>
+        <li class="nave__item"><a href="#offers">Ofertas</a></li>
+        <li class="nave__item"><a href="#about">Sobre nosotros</a></li>
+        <li class="nave__item"><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <aside class="hero">
+      <section class="hero__banner">
+        <img src="img/banner-adidas.avif" alt="Banner Adidas" />
+      </section>
+
+      <section class="hero__social">
+        <img src="img/banner/fb-logo.svg" alt="Facebook" />
+        <img src="img/banner/twitter_x_logo.webp" alt="Twitter" />
+        <img src="img/banner/instagram-logo-facebook-svgrepo-com.svg" alt="Instagram" />
+      </section>
+
+      <article class="hero__slogan">
+        <h2>ADIDAS TIENDA DEPORTIVA: RENDIMIENTO, ESTILO E INNOVACIÓN DESDE 1949</h2>
+        <p>
+          El deporte nos mantiene en forma. Te mantiene atento. Nos une. A través del deporte, tenemos el poder de cambiar vidas, inspirándo con historias de atletas, innovando con tecnología y impulsándote a ponerte en movimiento.
+          <br><br>
+          Encuentra ropa deportiva de alto rendimiento con la última tecnología para ayudarte a superar tus límites. No importa si eres runner, jugador de básquet, futbolista o alguien a quien simplemente le encanta mantenerse activo, nuestra tienda deportiva es tu hogar. Estamos aquí para ayudarte a entrenar más duro, correr más rápido y llegar más lejos con productos que se adaptan a tus movimientos y apoyan tus metas.
+          <br><br>
+        </p>
+        <img src="img/banner/adidas-slogan.jpg" alt="Logo Adidas" />
+      </article>
+    </aside>
+
+    <!-- MAIN -->
+    <main>
+      <h2>PRODUCTOS</h2>
+
+      <section class="filters">
+        <button class="filter__btn active" type="button" data-category="all">
+          Todos
+        </button>
+        <button class="filter__btn" type="button" data-category="ropa">
+          Ropa
+        </button>
+        <button class="filter__btn" type="button" data-category="calzado">
+          Calzado
+        </button>
+        <button class="filter__btn" type="button" data-category="ofertas">
+          Ofertas
+        </button>
+      </section>
+
+      <section class="search">
+        <input
+          type="text"
+          id="searchInput"
+          class="search__input"
+          placeholder="Buscar producto..."
+        />
+      </section>
+
+      <section class="products" id="products"></section>
+
+      <section class="offers" id="offers">
+        <h2>OFERTAS</h2>
+        <section class="offers__products" id="offersProducts"></section>
+      </section>
+
+      <section class="about" id="about">
+        <article class="about__content">
+          <h2>Sobre nosotros</h2>
+
+          <p>
+            En Adidas Store creemos que el deporte, el estilo y la innovación
+            pueden transformar la forma en la que te mueves cada día.
+          </p>
+
+          <p>
+            Nuestro objetivo es ofrecer productos deportivos modernos, cómodos y
+            funcionales para personas que buscan mejorar su rendimiento,
+            entrenar con confianza y mantener un estilo activo.
+          </p>
+
+          <section class="about__cards">
+            <article class="about__card">
+              <h3>Rendimiento</h3>
+              <p>Productos pensados para entrenar, correr y moverte mejor.</p>
+            </article>
+
+            <article class="about__card">
+              <h3>Estilo</h3>
+              <p>Diseños deportivos que combinan comodidad y personalidad.</p>
+            </article>
+
+            <article class="about__card">
+              <h3>Innovación</h3>
+              <p>Una experiencia de compra moderna, sencilla y funcional.</p>
+            </article>
+          </section>
+        </article>
+      </section>
+
+      <section class="contact" id="contact">
+        <article class="contact__content">
+          <h2>Contacto</h2>
+
+          <p>
+            ¿Tienes dudas sobre algún producto? Envíanos un mensaje y te
+            responderemos lo antes posible.
+          </p>
+
+          <form class="contact__form" id="contactForm">
+            <input type="text" id="name" placeholder="Tu nombre" required />
+
+            <input type="email" id="email" placeholder="Tu correo" required />
+
+            <textarea
+              id="message"
+              rows="5"
+              placeholder="Escribe tu mensaje"
+              required
+            ></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+          </form>
+        </article>
+      </section>
+
+      <section class="cart" id="cart">
+        <h2 class="cart__title">Carrito</h2>
+        <section class="cart__items"></section>
+
+        <section class="cart__total">
+          <p>Total:</p>
+          <span id="cartTotal">$0.00</span>
+        </section>
+
+        <button class="remove__item" type="button">COMPRAR</button>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <section class="footer__container">
+        <article class="footer__brand">
+          <h2>Adidas Store</h2>
+          <p>Tienda deportiva enfocada en rendimiento, estilo e innovación.</p>
+        </article>
+
+        <article class="footer__menu">
+          <h3>Enlaces</h3>
+          <a href="#">Inicio</a>
+          <a href="#products">Productos</a>
+          <a href="#offers">Ofertas</a>
+          <a href="#about">Sobre nosotros</a>
+          <a href="#contact">Contacto</a>
+        </article>
+
+        <article class="footer__menu">
+          <h3>Categorías</h3>
+          <a href="#products">Ropa</a>
+          <a href="#products">Calzado</a>
+          <a href="#offers">Descuentos</a>
+          <a href="#products">Novedades</a>
+        </article>
+
+        <article class="footer__menu">
+          <h3>Contacto</h3>
+          <p>Mérida, Yucatán</p>
+          <p>contacto@adidasstore.com</p>
+          <p>+52 999 000 0000</p>
+        </article>
+
+        <article class="footer__social">
+          <h3>Síguenos</h3>
+
+          <section class="footer__icons">
+            <a href="#" aria-label="Facebook">
+              <img src="img/banner/fb-logo.svg" alt="Facebook" />
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <img
+                src="img/banner/instagram-logo-facebook-svgrepo-com.svg"
+                alt="Instagram"
+              />
+            </a>
+
+            <a href="#" aria-label="Twitter">
+              <img src="img/banner/twitter_x_logo.webp" alt="Twitter" />
+            </a>
+          </section>
+        </article>
+      </section>
+
+      <section class="footer__bottom">
+        <p>© 2026 Adidas Store. Proyecto académico Front-End.</p>
+      </section>
+    </footer>
+
+    <section class="modal" id="productModal">
+      <article class="modal__content">
+        <button class="modal__close" id="modalClose" type="button">✕</button>
+
+        <img class="modal__img" id="modalImg" src="" alt="" />
+
+        <section class="modal__info">
+          <h2 id="modalTitle"></h2>
+          <p id="modalDescription"></p>
+          <p class="modal__price" id="modalPrice"></p>
+
+          <button class="modal__btn" id="modalAddBtn" type="button">
+            Agregar al carrito
+          </button>
+        </section>
+      </article>
+    </section>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
